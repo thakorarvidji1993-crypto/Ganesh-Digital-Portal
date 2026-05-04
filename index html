@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>શ્રી ગણેશ ડિજિટલ સેવા સદન</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Segoe UI, sans-serif;
+    background:#f1f5f9;
+}
+
+/* TOP BAR */
+.topbar{
+    background:#012a5e;
+    color:#fff;
+    padding:6px 15px;
+    display:flex;
+    justify-content:space-between;
+    font-size:14px;
+}
+
+/* HEADER */
+.header{
+    background:#fff;
+    padding:15px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+    color:#0b3d91;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* NAV */
+.navbar{
+    background:#0b3d91;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.navbar a{
+    color:#fff;
+    padding:12px 18px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.navbar a:hover{
+    background:#ffd700;
+    color:#000;
+}
+
+/* NOTICE */
+.notice{
+    background:#ffcc00;
+    padding:10px;
+    text-align:center;
+    font-weight:bold;
+}
+
+/* HERO */
+.hero{
+    background:#0b3d91;
+    color:#fff;
+    padding:40px 20px;
+    text-align:center;
+}
+
+.hero h2{
+    margin:0;
+    font-size:26px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    background:#ffd700;
+    color:#000;
+    padding:10px 18px;
+    border-radius:5px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* SERVICES */
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+    padding:25px;
+}
+
+.card{
+    background:#fff;
+    padding:18px;
+    border-radius:10px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+    border-left:5px solid #0b3d91;
+}
+
+.card h3{
+    margin:0;
+    color:#0b3d91;
+}
+
+/* FOOTER */
+.footer{
+    background:#012a5e;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- TOP -->
+<div class="topbar">
+    <div>📞 7096756895</div>
+    <div>📧 info@service.com</div>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+    શ્રી ગણેશ ડિજિટલ સેવા સદન
+</div>
+
+<!-- NAV -->
+<div class="navbar">
+    <a href="#">હોમ</a>
+    <a href="#">સેવાઓ</a>
+    <a href="#">ઓનલાઈન અરજી</a>
+    <a href="#">અરજી સ્થિતિ</a>
+    <a href="#">સંપર્ક</a>
+</div>
+
+<!-- NOTICE -->
+<div class="notice">
+📢 નવી સેવા શરૂ: પાન કાર્ડ, આધાર, પાસપોર્ટ અને ઈ-મુદ્રા લોન હવે ઉપલબ્ધ છે!
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h2>તમામ સરકારી સેવાઓ હવે એક જ જગ્યાએ</h2>
+    <p>ઝડપી | સુરક્ષિત | વિશ્વસનીય સેવા</p>
+    <a class="btn" href="#">ઓનલાઈન અરજી કરો</a>
+</div>
+
+<!-- SERVICES -->
+<div class="services">
+
+    <div class="card">
+        <h3>🪪 આધાર સેવા</h3>
+        <p>અપડેટ / ડાઉનલોડ</p>
+    </div>
+
+    <div class="card">
+        <h3>📄 પાન કાર્ડ</h3>
+        <p>નવી અરજી / સુધારો</p>
+    </div>
+
+    <div class="card">
+        <h3>🗳️ વોટર આઈડી</h3>
+        <p>નોંધણી / સુધારો</p>
+    </div>
+
+    <div class="card">
+        <h3>💰 ઈ-મુદ્રા લોન</h3>
+        <p>ઓનલાઈન અરજી</p>
+    </div>
+
+    <div class="card">
+        <h3>🌍 પાસપોર્ટ સેવા</h3>
+        <p>અરજી / સ્થિતિ તપાસો</p>
+    </div>
+
+    <div class="card">
+        <h3>🍚 રેશન કાર્ડ</h3>
+        <p>નવી / સુધારો</p>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+© 2025 શ્રી ગણેશ ડિજિટલ સેવા સદન - મહેસાણા
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>શ્રી ગણેશ ડિજિટલ સેવા સદન</title>
+
+<style>
+body {
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:#f1f5f9;
+}
+
+/* TOP BAR */
+.topbar {
+    background:#012a5e;
+    color:#fff;
+    padding:5px 20px;
+    font-size:14px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* HEADER */
+.header {
+    background:#ffffff;
+    padding:15px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size:22px;
+    font-weight:bold;
+    color:#0b3d91;
+}
+
+/* NOTIFICATION ICON */
+.notify {
+    position:relative;
+    cursor:pointer;
+    font-size:20px;
+}
+
+.notify span {
+    position:absolute;
+    top:-5px;
+    right:-8px;
+    background:red;
+    color:#fff;
+    font-size:10px;
+    width:16px;
+    height:16px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+}
+
+/* NAVBAR */
+.navbar {
+    background:#0b3d91;
+    display:flex;
+    justify-content:center;
+}
+
+.navbar a {
+    color:#fff;
+    padding:14px 20px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.navbar a:hover {
+    background:#ffd700;
+    color:#000;
+}
+
+/* NOTICE */
+.notice {
+    background:#ffcc00;
+    padding:10px;
+    text-align:center;
+    font-weight:bold;
+}
+
+/* HERO */
+.hero {
+    background:#0b3d91;
+    color:#fff;
+    padding:50px 20px;
+    text-align:center;
+}
+
+.btn {
+    background:#ffd700;
+    color:#000;
+    padding:10px 20px;
+    margin-top:15px;
+    display:inline-block;
+    border-radius:5px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* SERVICES */
+.services {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.card {
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    border-left:5px solid #0b3d91;
+    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color:#0b3d91;
+}
+
+/* FOOTER */
+.footer {
+    background:#012a5e;
+    color:#fff;
+    padding:20px;
+    text-align:center;
+}
+
+/* WHATSAPP BUTTON */
+.whatsapp {
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:#fff;
+    font-size:26px;
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.whatsapp:hover {
+    background:#1ebe5d;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <div>📞 7096756895</div>
+    <div>📧 info@service.com</div>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+    <div class="logo">શ્રી ગણેશ ડિજિટલ સેવા સદન</div>
+
+    <!-- NOTIFICATION BELL -->
+    <div class="notify">
+        🔔
+        <span>3</span>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <a href="#">હોમ</a>
+    <a href="#">સેવાઓ</a>
+    <a href="#">ઓનલાઈન અરજી</a>
+    <a href="#">અરજી સ્થિતિ</a>
+    <a href="#">સંપર્ક</a>
+</div>
+
+<!-- NOTICE -->
+<div class="notice">
+📢 નવી સેવા શરૂ: પાન કાર્ડ, આધાર, પાસપોર્ટ અને ઈ-મુદ્રા લોન હવે ઉપલબ્ધ છે!
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h2>તમામ સરકારી સેવાઓ હવે એક જ જગ્યાએ</h2>
+    <p>ઝડપી | સુરક્ષિત | વિશ્વસનીય સેવા</p>
+    <a href="#" class="btn">ઓનલાઈન અરજી કરો</a>
+</div>
+
+<!-- SERVICES -->
+<div class="services">
+
+    <div class="card"><h3>🪪 આધાર સેવા</h3><p>અપડેટ / ડાઉનલોડ</p></div>
+    <div class="card"><h3>📄 પાન કાર્ડ</h3><p>નવી અરજી / સુધારો</p></div>
+    <div class="card"><h3>🗳️ વોટર આઈડી</h3><p>નોંધણી / સુધારો</p></div>
+    <div class="card"><h3>💰 ઈ-મુદ્રા લોન</h3><p>ઓનલાઈન અરજી</p></div>
+    <div class="card"><h3>🌍 પાસપોર્ટ સેવા</h3><p>અરજી / સ્થિતિ તપાસો</p></div>
+    <div class="card"><h3>🍚 રેશન કાર્ડ</h3><p>નવી / સુધારો</p></div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <p>© 2025 શ્રી ગણેશ ડિજિટલ સેવા સદન - મહેસાણા</p>
+</div>
+
+<!-- WHATSAPP BUTTON -->
+<a class="whatsapp" href="https://wa.me/917096756895" target="_blank">
+    💬
+</a>
+
+</body>
+</html>
